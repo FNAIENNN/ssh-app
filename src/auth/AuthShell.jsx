@@ -133,7 +133,7 @@ export default function AuthShell({ title, subtitle, children, footer }) {
 
       {/* Bottom copyright */}
       <p className="absolute bottom-5 text-[11px] text-white/30 select-none tracking-wide">
-        &copy; {new Date().getFullYear()} Oryxen
+        &copy; {new Date().getFullYear()} Aqua SSH
       </p>
     </div>
   );

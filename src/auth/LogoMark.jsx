@@ -4,7 +4,7 @@ export function LogoMark({ size = 40, className = '' }) {
   return (
     <img
       src="/logo.png"
-      alt="Oryxen"
+      alt="Aqua SSH"
       width={size}
       height={size}
       className={`select-none ${className}`}

@@ -147,7 +147,7 @@ export function buildDemoData() {
 
   const profiles = [
     {
-      id: DEMO_USER_ID, email: 'demo@oryxen.io', full_name: 'Demo Field Officer',
+      id: DEMO_USER_ID, email: 'demo@example.com', full_name: 'Demo Field Officer',
       phone: '+91 90000 00000', role: 'manager',
       site_ids: ['s-akividu', 's-bhimavaram', 's-palakollu'],
       created_at: new Date().toISOString(), updated_at: new Date().toISOString(),
@@ -592,7 +592,7 @@ export function buildDemoData() {
   };
 }
 
-export const DEMO_USER = { id: DEMO_USER_ID, email: 'demo@oryxen.io' };
+export const DEMO_USER = { id: DEMO_USER_ID, email: 'demo@example.com' };
 
 // ── row constructors ────────────────────────────────────────────────────
 function tank(id, site_id, section_id, name, area_acres, quantity, seed_type, hatchery, start_date) {

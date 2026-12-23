@@ -1,5 +1,5 @@
 -- ============================================================================
---  SSH — Aquaculture Site & Seed Management Platform (Oryxen)
+--  SSH — Aquaculture Site & Seed Management Platform
 --  Initial schema.  Run on a fresh Supabase project.
 --  Implements the data model from PRD §11 with Row Level Security scoped
 --  per site / per user. Enables Postgres + Realtime + Storage extensions.

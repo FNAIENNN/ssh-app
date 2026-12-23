@@ -384,7 +384,7 @@ export default function ReviewAndPayment({
 
   // Helper values
   const buyingCompanyName = billingData.buying_company || graderData.buyer_name || 'Sri Laxmi Seafoods Exporters';
-  const farmName = billingData.farm_name || 'Oryxen Shrimp Farms - Unit 1';
+  const farmName = billingData.farm_name || 'Shrimp Farm - Unit 1';
   const farmerName = billingData.farmer_name || 'Ram Kumar';
   const farmerPhone = billingData.farmer_phone || '9876543210';
   const graderName = graderData.name || billingData.grader_name || 'Ramesh Graders & Co.';

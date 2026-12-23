@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "SSH — Aquaculture Site & Seed Management Platform (Oryxen)",
+  "description": "Aqua SSH: shrimp farm site, seed and harvest management",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

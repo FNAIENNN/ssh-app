@@ -31,7 +31,7 @@ export default function Login() {
 
   async function enterDemo() {
     setBusy(true);
-    const { error } = await signIn('demo@oryxen.io', 'demo');
+    const { error } = await signIn('demo@example.com', 'demo');
     setBusy(false);
     if (error) {
       toast.error(error.message || 'Could not start demo');

@@ -1,6 +1,6 @@
 # SSH: shrimp farm management
 
-A web app that follows a shrimp crop from seed stocking to the harvest bill. An ESP32-S3 on the weighing scale sends each reading straight to the browser, so nobody has to copy numbers by hand.
+A web app that follows a shrimp crop from seed stocking to the harvest bill. An ESP32-S3 on the weighing scale sends each reading straight to the browser, so nobody has to copy numbers by hand. Built with a friend.
 
 **[Open the live app](https://ssh-app.vercel.app)** and choose **Try the demo**. No account is needed.
 
